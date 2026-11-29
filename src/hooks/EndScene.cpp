@@ -180,11 +180,11 @@ HRESULT __stdcall Base::Hooks::EndScene(LPDIRECT3DDEVICE9 pDevice) {
 	}
 
 	if (!Data::InitImGui) return Data::oEndScene(pDevice);
-
+#ifndef SPEEDRUN_BUILD
 	if (GameHook::weaponswap_toggle) {
 		GameHook::InitWeaponSwitch();
 	}
-
+#endif
 	ImGui_ImplDX9_NewFrame();
 	ImGui_ImplWin32_NewFrame();
 	ImGui::NewFrame();
