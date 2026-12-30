@@ -1734,6 +1734,7 @@ void GameHook::GameImGui(void) {
 
             if (ImGui::Checkbox("Link Game Logic To Delta Time", &GameHook::linkGameToDelta_toggle)) {
                 GameHook::LinkGameToDelta(GameHook::linkGameToDelta_toggle);
+                GameHook::UpdateHooks();
             }
             help_marker("These options are very much run unsafe and are here to demonstrate progress");
 
@@ -2474,6 +2475,7 @@ void GameHook::GameImGui(void) {
 
             if (ImGui::Checkbox("Link Game Logic To Delta Time", &GameHook::linkGameToDelta_toggle)) {
                 GameHook::LinkGameToDelta(GameHook::linkGameToDelta_toggle);
+                GameHook::UpdateHooks();
             }
             help_marker("These options are very much run unsafe and are here to demonstrate progress");
 
